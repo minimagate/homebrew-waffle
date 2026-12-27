@@ -1,28 +1,28 @@
 class Waffle < Formula
   desc "Lean coding agent for the terminal"
   homepage "https://github.com/minimagate/waffle"
-  version "2.0.0"
+  version "2.0.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/minimagate/waffle/releases/download/v2.0.0/waffle-2.0.0-darwin-arm64.tar.gz"
-      sha256 "8c88240feafd53c6845c05ea7bdb186c913a98face9883270e226e654d7557cb"
+      url "https://github.com/minimagate/waffle/releases/download/v2.0.1/waffle-2.0.1-darwin-arm64.tar.gz"
+      sha256 "2a855992a1f718146fe152bbc341574c8e5e4a80b4f8463d4c0770273dc32c2b"
     end
     on_intel do
-      url "https://github.com/minimagate/waffle/releases/download/v2.0.0/waffle-2.0.0-darwin-amd64.tar.gz"
-      sha256 "8ff463939a5a29e7bae5ce774ecd0c40b543ac4352347de8b8cd760d5df5f0ac"
+      url "https://github.com/minimagate/waffle/releases/download/v2.0.1/waffle-2.0.1-darwin-amd64.tar.gz"
+      sha256 "227802c4ee726d1d40801e445cf4dc9f16e0e5f29b4a88628a03e9f707791614"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/minimagate/waffle/releases/download/v2.0.0/waffle-2.0.0-linux-arm64.tar.gz"
-      sha256 "f50d8f68109f596c43451338972ebd816f57a8a535b03318634d00ec8bbe44d4"
+      url "https://github.com/minimagate/waffle/releases/download/v2.0.1/waffle-2.0.1-linux-arm64.tar.gz"
+      sha256 "bff0abded571b285c9b41fdeaad2a0180596e778db103b5261aff7f7c1a90cdd"
     end
     on_intel do
-      url "https://github.com/minimagate/waffle/releases/download/v2.0.0/waffle-2.0.0-linux-amd64.tar.gz"
-      sha256 "509c1da7276ef518ec3dc58dea9d49554b42ed979cd16555e290f103ce39bec1"
+      url "https://github.com/minimagate/waffle/releases/download/v2.0.1/waffle-2.0.1-linux-amd64.tar.gz"
+      sha256 "7abacf9caec264afdd96da10cb8990494e8856eb95fc8782f6568aa39cba0ebe"
     end
   end
 
